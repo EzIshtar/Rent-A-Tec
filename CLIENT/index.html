@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rent-A-Tec</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">RENT<span class="dot">·</span>A<span class="dot">·</span>TEC <small>SERVICE MARKETPLACE</small></div>
+  <div class="role-switch">
+    <button data-role="customer" class="active">Customer</button>
+    <button data-role="technician">Technician</button>
+    <button data-role="admin">Admin</button>
+  </div>
+  <div class="api-config">
+    <span class="api-dot" id="apiDot"></span>
+    <input type="text" id="apiInput" placeholder="http://localhost:8000" />
+  </div>
+</div>
+
+<main>
+  <section class="panel active" id="panel-customer"></section>
+  <section class="panel" id="panel-technician"></section>
+  <section class="panel" id="panel-admin"></section>
+</main>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script src="app.js"></script>
+<script src="customer.js"></script>
+<script src="technician.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
